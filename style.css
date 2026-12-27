@@ -127,13 +127,10 @@ h1 { font-size: clamp(42px, 8vw, 112px); letter-spacing: -0.045em; margin: 0 0 1
   bottom: 0;
 }
 
-/* Comportamento para telas touch */
-@media (hover: none) and (pointer: coarse) {
-  .art:active .img-hover {
-    opacity: 1;
-  }
+.art.ativo .img-hover {
+  opacity: 1;
+}
 
-  .art:active .img-original {
-    opacity: 0;
-  }
+.art.ativo .img-original {
+  opacity: 0;
 }

@@ -18,7 +18,7 @@
       <div class="intro">
         <p class="eyebrow">[ PINTURA / MURALISMO ]</p>
       <h1 id="titulo">PORTFÓLIO</h1>
-        <p class="hint">[ Passe o mouse por cima das imagens para ver a pintura. ]</p>
+        <p class="hint">[ Passe o mouse por cima das imagens para ver a proposta. ]</p>
       </div>
      
 <div class="grupo">
@@ -97,5 +97,14 @@
       <p>PintaiRJ · (21) 96737-6550</p>
     </footer>
   </main>
+
+<script>
+document.querySelectorAll('.art').forEach(art => {
+  art.addEventListener('click', () => {
+    art.classList.toggle('ativo');
+  });
+});
+</script>
+
 </body>
 </html>
