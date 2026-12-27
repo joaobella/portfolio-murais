@@ -100,8 +100,9 @@
 
 <script>
 document.querySelectorAll('.art').forEach(art => {
-  art.addEventListener('click', () => {
-    art.classList.toggle('ativo');
+  art.addEventListener('click', function(e) {
+    e.preventDefault();
+    this.classList.toggle('ativo');
   });
 });
 </script>

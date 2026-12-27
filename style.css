@@ -61,7 +61,15 @@ h1 { font-size: clamp(42px, 8vw, 112px); letter-spacing: -0.045em; margin: 0 0 1
 .art { position: relative; overflow: hidden; margin: 0; min-width: 0; background: #ccc; }
 .art img { display: block; position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .art .img-hover { opacity: 0; transition: opacity .4s ease; pointer-events: none; }
-@media (hover: hover) { .art:hover .img-hover { opacity: 1; } }
+@media (hover: hover) and (pointer: fine) {
+  .art:hover .img-hover {
+    opacity: 1;
+  }
+
+  .art:hover .img-original {
+    opacity: 0;
+  }
+}
 .art:focus-visible .img-hover { opacity: 1; }
 .art:focus-visible { outline: 3px solid #e65d16; outline-offset: 2px; }
 .art-01 { grid-column: 1 / 5; grid-row: 1; aspect-ratio: 1 / 1; }
@@ -127,6 +135,28 @@ h1 { font-size: clamp(42px, 8vw, 112px); letter-spacing: -0.045em; margin: 0 0 1
   bottom: 0;
 }
 
+.art.ativo .img-hover {
+  opacity: 1;
+}
+
+.art.ativo .img-original {
+  opacity: 0;
+}
+
+/* Evita menu de contexto e seleção nas imagens */
+.art {
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  user-select: none;
+  touch-action: manipulation;
+}
+
+.art img {
+  -webkit-user-drag: none;
+  user-select: none;
+}
+
+/* Imagem alternativa ativada pelo toque */
 .art.ativo .img-hover {
   opacity: 1;
 }
