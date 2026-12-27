@@ -164,3 +164,14 @@ h1 { font-size: clamp(42px, 8vw, 112px); letter-spacing: -0.045em; margin: 0 0 1
 .art.ativo .img-original {
   opacity: 0;
 }
+
+/* Desativar efeito nos murais de imagem única */
+
+.art-05 .img-hover,
+.art-07 .img-hover,
+.art-08 .img-hover,
+.art-09 .img-hover,
+.art-10 .img-hover,
+.art-11 .img-hover {
+  display: none !important;
+}
