@@ -54,7 +54,7 @@
 
     <figure class="art art-05" tabindex="0" aria-label="Mural 05">
       <img class="img-original" src="imagens/mural05.jpg" alt="Mural 05">
-      <!--<img class="img-hover" src="imagens/mural05-02.jpg">-->
+      <img class="img-hover" src="imagens/mural05-02.jpg">
     </figure>
 
     <figure class="art art-06" tabindex="0" aria-label="Mural 06">
@@ -100,16 +100,10 @@
 
 <script>
 document.querySelectorAll('.art').forEach(art => {
-
-  if (art.matches('.art-05, .art-07, .art-08, .art-09, .art-10, .art-11')) {
-    return;
-  }
-
   art.addEventListener('click', function(e) {
     e.preventDefault();
     this.classList.toggle('ativo');
   });
-
 });
 </script>
 
